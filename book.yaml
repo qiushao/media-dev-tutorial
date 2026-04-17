@@ -1,0 +1,17 @@
+title: "音视频开发入门"
+subtitle: "基于 Linux 开发环境与 Android 目标平台"
+author: "qiushao"
+date: "2026"
+lang: zh-CN
+description: |
+  一本面向 Android 开发者的音视频开发入门书籍，
+  涵盖音视频基础理论、FFmpeg、NDK 开发、MediaCodec、
+  流媒体协议、播放器开发、直播系统等完整知识体系。
+keywords:
+  - 音视频开发
+  - Android
+  - FFmpeg
+  - MediaCodec
+  - 直播
+  - WebRTC
+  - NDK
